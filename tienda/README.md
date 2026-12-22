@@ -37,11 +37,4 @@ Token: enviar en el encabezado `Authorization: Bearer <token>`.
 - Para pagar: dirección obligatoria y tarjeta de 16 dígitos.
 - Un producto que no existe? debe responder 404.
 
-## Plan de trabajo sugerido
-
-1. Escribir casos de prueba manuales a partir de las reglas de arriba.
-2. Ejecutarlos contra `BUGS=on` y anotar los fallos como reportes de error.
-3. Automatizar la API (Postman o Python + requests/pytest).
-4. Automatizar la pantalla (Playwright, Cypress o Selenium) usando los `data-testid`.
-5. Correr todo en GitHub Actions.
-6. Verificar que las pruebas pasan con `BUGS=off`.
+- Documentación de pruebas en la carpeta docs/

@@ -7,7 +7,8 @@ Tienda pequeña hecha para practicar QA Automation: pantalla web + API.
 ```bash
 pip install flask
 python app.py                 # versión CON errores (BUGS=on)
-BUGS=off python app.py        # versión correcta (en Windows: set BUGS=off)
+BUGS=off python app.py  
+$env:BUGS="off"; py tienda/app.py  # versión correcta (en Windows: set BUGS=off)
 ```
 
 Abre http://localhost:5000

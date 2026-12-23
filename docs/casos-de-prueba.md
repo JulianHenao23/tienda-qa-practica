@@ -13,3 +13,10 @@ Estado: Pasó / Falló / Pendiente.
 | TC-04 | Registro con clave de 6 caracteres | testuser@example.com / 123456 | 201 | Pasó | tests/test_api_registro_usuario.py |
 | TC-05 | Registro con correo sin "@" | testuserexample.com / 123456 | 400 | Falló (BUG-01) | tests/test_api_registro_usuario.py |
 | TC-06 | Registro con correo repetido | mismo correo dos veces | 409 | Pasó | tests/test_api_registro_usuario.py |
+
+
+## Login 
+| ID | Caso | Datos | Esperado | Estado | Automatizado en |
+|---|---|---|---|---|---|
+| TC-07 | Inicio de sesion con datos válidos | qa1@correo.com / contra123 | 200 | Pasó | test_api_inicio_sesion.py 
+| TC-08 | Inicio de sesion con contraseña equivocada | qa1@correo.com / contraquenoesvalida | 401 | Pasó | test_api_inicio_sesion.py 

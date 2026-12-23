@@ -26,3 +26,5 @@ FAILED tests/test_registrar_usuario.py::test_tc05_registro_correo_sin_arroba - a
 
 **Verificación**
 Con BUGS=off el caso TC-05 pasa (la tienda responde 400), por lo que el fallo se origina en la tienda y no en la prueba.
+
+### BUG-02:

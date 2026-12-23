@@ -6,6 +6,7 @@ def registrar(correo, clave):
     return requests.post(f"{BASE}/register",
                          json={"email": correo, "password": clave})
 
+
 def test_tc01_registro_con_datos_validos():
     response = requests.post(f"{BASE}/register", json={
         "email": "testuser@example.com",

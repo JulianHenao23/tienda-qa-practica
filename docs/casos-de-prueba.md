@@ -18,5 +18,7 @@ Estado: Pasó / Falló / Pendiente.
 ## Login 
 | ID | Caso | Datos | Esperado | Estado | Automatizado en |
 |---|---|---|---|---|---|
-| TC-07 | Inicio de sesion con datos válidos | qa1@correo.com / contra123 | 200 | Pasó | test_api_inicio_sesion.py 
-| TC-08 | Inicio de sesion con contraseña equivocada | qa1@correo.com / contraquenoesvalida | 401 | Pasó | test_api_inicio_sesion.py 
+| TC-07 | Inicio de sesion con datos válidos | qa@correo.com / clave123 | 200 | Pasó | tests/test_api_inicio_sesion.py |
+| TC-08 | Inicio de sesion con contraseña equivocada | qa@correo.com / contraquenoesvalida | 401 | Pasó | tests/test_api_inicio_sesion.py |
+| TC-09 | inicio sesion con la clave en otras mayusculas | qa@correo.com / CLAVE123 | 401 | Fallo (BUG-02) | tests/test_api_inicio_sesion.py |
+| TC-10 | inicio sesion con usuario inexistente | usuario@inexistente.com / contrainventada | 401 | Paso | tests/test_api_inicio_sesion.py |

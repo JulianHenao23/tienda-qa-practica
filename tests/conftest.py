@@ -10,7 +10,7 @@ def limpiar_datos():
 
 @pytest.fixture
 def usuario_registrado():
-    datos = {"email": "qa@correo.com", "password": "contra123"}
+    datos = {"email": "qa@correo.com", "password": "clave123"}
     requests.post(f"{BASE}/register", json=datos)
     return datos
 
